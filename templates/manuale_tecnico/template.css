@@ -1,0 +1,216 @@
+/* Template CSS per Manuale Tecnico - Playwright Renderer */
+
+@page {
+    size: A4;
+    margin: 2.5cm;
+    @bottom-center {
+        content: counter(page);
+        font-size: 10pt;
+        color: #666;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Calibri', 'Arial', sans-serif;
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #2c3e50;
+    background: #fff;
+}
+
+/* Titoli */
+h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    text-align: left;
+    margin: 14pt 0;
+    color: #1a1a1a;
+    page-break-after: avoid;
+}
+
+h2 {
+    font-size: 16pt;
+    font-weight: bold;
+    margin: 14pt 0 8pt 0;
+    color: #2c3e50;
+    page-break-before: auto;
+    page-break-after: avoid;
+}
+
+h3 {
+    font-size: 14pt;
+    font-weight: bold;
+    margin: 12pt 0 6pt 0;
+    color: #34495e;
+    page-break-after: avoid;
+}
+
+h4 {
+    font-size: 13pt;
+    font-weight: bold;
+    margin: 10pt 0 6pt 0;
+    color: #34495e;
+}
+
+/* Paragrafi */
+p {
+    margin: 0 0 8pt 0;
+    text-align: justify;
+    line-height: 1.5;
+}
+
+/* Liste */
+ul, ol {
+    margin: 8pt 0 8pt 20pt;
+    padding-left: 20pt;
+}
+
+li {
+    margin: 4pt 0;
+    line-height: 1.5;
+}
+
+/* Box didattici */
+.box {
+    margin: 12pt 0;
+    padding: 12pt;
+    border-left: 4pt solid;
+    border-radius: 4pt;
+    page-break-inside: avoid;
+}
+
+.box.note {
+    background-color: #e8f4f8;
+    border-color: #3498db;
+}
+
+.box.note::before {
+    content: "📝 Nota: ";
+    font-weight: bold;
+    color: #2980b9;
+}
+
+.box.warning {
+    background-color: #fff3cd;
+    border-color: #f39c12;
+}
+
+.box.warning::before {
+    content: "⚠️ Attenzione: ";
+    font-weight: bold;
+    color: #e67e22;
+}
+
+.box.example {
+    background-color: #d4edda;
+    border-color: #27ae60;
+}
+
+.box.example::before {
+    content: "💡 Esempio: ";
+    font-weight: bold;
+    color: #229954;
+}
+
+/* Figure e immagini */
+figure {
+    margin: 16pt 0;
+    page-break-inside: avoid;
+    text-align: center;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+figcaption {
+    margin-top: 8pt;
+    font-size: 10pt;
+    font-style: italic;
+    color: #666;
+    text-align: center;
+}
+
+/* Tabelle */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12pt 0;
+    page-break-inside: avoid;
+}
+
+table th,
+table td {
+    padding: 8pt;
+    border: 1pt solid #ddd;
+    text-align: left;
+}
+
+table th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+/* Code blocks */
+pre {
+    background-color: #f4f4f4;
+    border: 1pt solid #ddd;
+    border-radius: 4pt;
+    padding: 12pt;
+    margin: 12pt 0;
+    overflow-x: auto;
+    page-break-inside: avoid;
+    font-family: 'Courier New', monospace;
+    font-size: 10pt;
+}
+
+code {
+    background-color: #f4f4f4;
+    padding: 2pt 4pt;
+    border-radius: 2pt;
+    font-family: 'Courier New', monospace;
+    font-size: 10pt;
+}
+
+/* Page breaks */
+h1 {
+    page-break-before: always;
+}
+
+h1:first-child {
+    page-break-before: auto;
+}
+
+/* Link */
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Print optimizations */
+@media print {
+    body {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+    
+    .box {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
+
+
